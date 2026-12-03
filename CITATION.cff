@@ -45,11 +45,50 @@ keywords:
   - ice sheets
   - frozen ground
 authors:
+  - given-names: Piyush
+    family-names: Agram
+    affiliation: Earth Daily
+    orcid: https://orcid.org/0000-0003-0711-0264
+    alias: piyushrpt
+  - given-names: David
+    family-names: Bekaert
+    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
+    orcid: https://orcid.org/0000-0002-0408-0488
+    alias: dbekaert
+  - given-names: Seyeon
+    family-names: Jeon
+    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
+    orcid:
+    alias: seyeonjeon
+  - given-names: Mary Grace
+    family-names: Bato
+    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
+    orcid: https://orcid.org/0000-0002-8390-1087
+    alias: gracebato
+  - given-names: Steven
+    family-names: Chan
+    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
+    orcid: https://orcid.org/0000-0001-6731-0079
+    alias: stevenkchan
+  - given-names: Luca
+    family-names: Cinquini
+    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
+    alias: LucaCinquini
   - given-names: Kim
     family-names: Fairbanks
     affiliation: Alaska Satellite Facility, Geophysical Institute, University of Alaska Fairbanks, Fairbanks, AK USA
     orcid: https://orcid.org/0009-0006-9026-8327
     alias: SpicyGarlicAlbacoreRoll
+  - given-names: Marin
+    family-names: Govorcin
+    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
+    orcid: https://orcid.org/0000-0003-1534-4992
+    alias: mgovorcin
+  - given-names: Alexander
+    family-names: Handwerger
+    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
+    orcid: https://orcid.org/0000-0001-9235-3871
+    alias: alhandwerger
   - given-names: Jake
     family-names: Herrmann
     affiliation: Alaska Satellite Facility, Geophysical Institute, University of Alaska Fairbanks, Fairbanks, AK USA
@@ -59,11 +98,26 @@ authors:
     affiliation: Alaska Satellite Facility, Geophysical Institute, University of Alaska Fairbanks, Fairbanks, AK USA
     orcid: https://orcid.org/0009-0003-8206-5982
     alias: williamh890
+  - given-names: Sara
+    family-names: Mirzaee
+    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
+    orcid: https://orcid.org/0000-0001-8194-5951
+    alias: mirzaees
   - given-names: Andrew
     family-names: Player
     affiliation: Alaska Satellite Facility, Geophysical Institute, University of Alaska Fairbanks, Fairbanks, AK USA
     orcid: https://orcid.org/0009-0008-9736-7314
     alias: AndrewPlayer3
+  - given-names: Simran
+    family-names: Sangha
+    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
+    orcid: https://orcid.org/0000-0002-7458-9992
+    alias: sssangha
+  - given-names: Scott
+    family-names: Staniewicz
+    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
+    orcid: https://orcid.org/0000-0002-3055-5731
+    alias: scottstanie
   - given-names: Forrest
     family-names: Williams
     affiliation: URSA Space Systems
