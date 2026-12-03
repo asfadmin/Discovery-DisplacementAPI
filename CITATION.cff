@@ -55,11 +55,6 @@ authors:
     affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
     orcid: https://orcid.org/0000-0002-0408-0488
     alias: dbekaert
-  - given-names: Seyeon
-    family-names: Jeon
-    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
-    orcid:
-    alias: seyeonjeon
   - given-names: Mary Grace
     family-names: Bato
     affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
@@ -98,6 +93,11 @@ authors:
     affiliation: Alaska Satellite Facility, Geophysical Institute, University of Alaska Fairbanks, Fairbanks, AK USA
     orcid: https://orcid.org/0009-0003-8206-5982
     alias: williamh890
+  - given-names: Seyeon
+    family-names: Jeon
+    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
+    orcid:
+    alias: seyeonjeon
   - given-names: Sara
     family-names: Mirzaee
     affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
