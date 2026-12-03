@@ -4,7 +4,7 @@ message: >-
   metadata from this file.
 
 title: Discovery Displacement API
-doi: TODO
+doi: 10.5281/zenodo.24335986
 contact:
   - name: NASA Earthdata Forum
     website: https://forum.earthdata.nasa.gov
@@ -96,7 +96,6 @@ authors:
   - given-names: Seyeon
     family-names: Jeon
     affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
-    orcid:
     alias: seyeonjeon
   - given-names: Sara
     family-names: Mirzaee
