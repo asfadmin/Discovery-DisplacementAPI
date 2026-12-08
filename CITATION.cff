@@ -50,16 +50,16 @@ authors:
     affiliation: Earth Daily
     orcid: https://orcid.org/0000-0003-0711-0264
     alias: piyushrpt
-  - given-names: David
-    family-names: Bekaert
-    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
-    orcid: https://orcid.org/0000-0002-0408-0488
-    alias: dbekaert
   - given-names: Mary Grace
     family-names: Bato
     affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
     orcid: https://orcid.org/0000-0002-8390-1087
     alias: gracebato
+  - given-names: David
+    family-names: Bekaert
+    affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
+    orcid: https://orcid.org/0000-0002-0408-0488
+    alias: dbekaert
   - given-names: Steven
     family-names: Chan
     affiliation: Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA
