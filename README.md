@@ -95,3 +95,6 @@ pytest --ignore=tests/yml_tests/test_authorized
 The intended flow from pull request to release is:
 `feat/bug-branch`->`test`->`prod`
 
+# Programmatic access
+
+To programmatically query a point-based timeseries in your own AWS environment, see this [README](examples/tutorials/export_timeseries/README.md). 
