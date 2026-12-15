@@ -1,0 +1,13 @@
+name: opera-disp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - asf_search>14.0.0
+  - "zarr<3"
+  - xarray
+  - fsspec
+  - pyproj
+  - rasterio
+  - s3fs
+  - shapely
